@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文章列表 - 霜羽集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/articles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="snow-container"></div>
+    
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">❄</span>
+                <span class="logo-text">霜羽集</span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">首页</a>
+                <a href="articles.html" class="nav-link active">文章</a>
+                <a href="#" class="nav-link">随笔</a>
+                <a href="#" class="nav-link">关于</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content articles-page">
+        <section class="page-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="page-title">
+                    <span class="title-decoration">✦</span>
+                    所有文章
+                    <span class="title-decoration">✦</span>
+                </h1>
+                <p class="page-subtitle">记录每一刻的思考与感动</p>
+            </div>
+        </section>
+
+        <section class="articles-container container">
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">分类</h3>
+                    <ul class="category-list">
+                        <li><a href="#" class="category-item active">全部文章 <span class="count">24</span></a></li>
+                        <li><a href="#" class="category-item">生活随笔 <span class="count">8</span></a></li>
+                        <li><a href="#" class="category-item">旅行日志 <span class="count">6</span></a></li>
+                        <li><a href="#" class="category-item">读书笔记 <span class="count">5</span></a></li>
+                        <li><a href="#" class="category-item">人物访谈 <span class="count">3</span></a></li>
+                        <li><a href="#" class="category-item">技术分享 <span class="count">2</span></a></li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">标签云</h3>
+                    <div class="tag-cloud">
+                        <a href="#" class="tag-item">阅读</a>
+                        <a href="#" class="tag-item">旅行</a>
+                        <a href="#" class="tag-item">摄影</a>
+                        <a href="#" class="tag-item">写作</a>
+                        <a href="#" class="tag-item">咖啡</a>
+                        <a href="#" class="tag-item">音乐</a>
+                        <a href="#" class="tag-item">电影</a>
+                        <a href="#" class="tag-item">生活</a>
+                    </div>
+                </div>
+                
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">最新评论</h3>
+                    <ul class="recent-comments">
+                        <li class="comment-item">
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=50&q=80" alt="" class="comment-avatar">
+                            <div class="comment-content">
+                                <p class="comment-text">写得真好，深深触动了我的心...</p>
+                                <span class="comment-time">2小时前</span>
+                            </div>
+                        </li>
+                        <li class="comment-item">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&q=80" alt="" class="comment-avatar">
+                            <div class="comment-content">
+                                <p class="comment-text">期待更多这样的好文章！</p>
+                                <span class="comment-time">5小时前</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+
+            <div class="articles-main">
+                <div class="articles-filter">
+                    <span class="filter-label">排序：</span>
+                    <select class="filter-select" id="sortSelect">
+                        <option value="latest">最新发布</option>
+                        <option value="popular">最多浏览</option>
+                        <option value="liked">最多喜欢</option>
+                    </select>
+                </div>
+
+                <div class="articles-grid">
+                    <article class="article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1491002052546-bf38f186af56?w=600&q=80" alt="">
+                            <span class="article-category">生活随笔</span>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span class="meta-date">2026年3月15日</span>
+                                <span class="meta-separator">•</span>
+                                <span class="meta-author">林清雪</span>
+                            </div>
+                            <h3 class="article-title">
+                                <a href="article-detail.html">在冬日的暖阳里，寻找内心的宁静</a>
+                            </h3>
+                            <p class="article-excerpt">当第一缕阳光穿透薄雾，洒在窗台上那盆多肉植物的叶片上，我感受到了季节更迭的温柔...</p>
+                            <div class="article-footer">
+                                <div class="article-tags">
+                                    <span class="article-tag">生活</span>
+                                    <span class="article-tag">感悟</span>
+                                </div>
+                                <div class="article-stats">
+                                    <span class="stat-item">♡ 328</span>
+                                    <span class="stat-item">💬 42</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&q=80" alt="">
+                            <span class="article-category">旅行日志</span>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span class="meta-date">2026年3月8日</span>
+                                <span class="meta-separator">•</span>
+                                <span class="meta-author">林清雪</span>
+                            </div>
+                            <h3 class="article-title">
+                                <a href="#">厦门记忆：海风与鼓浪屿的钢琴声</a>
+                            </h3>
+                            <p class="article-excerpt">漫步在鼓浪屿的小巷中，每一步都能听到历史的回响。那些百年老建筑静静诉说着往日的故事...</p>
+                            <div class="article-footer">
+                                <div class="article-tags">
+                                    <span class="article-tag">旅行</span>
+                                    <span class="article-tag">摄影</span>
+                                </div>
+                                <div class="article-stats">
+                                    <span class="stat-item">♡ 256</span>
+                                    <span class="stat-item">💬 31</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?w=600&q=80" alt="">
+                            <span class="article-category">读书笔记</span>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span class="meta-date">2026年3月1日</span>
+                                <span class="meta-separator">•</span>
+                                <span class="meta-author">林清雪</span>
+                            </div>
+                            <h3 class="article-title">
+                                <a href="#">《小王子》——每个大人都曾经是孩子</a>
+                            </h3>
+                            <p class="article-excerpt">重读经典，总能有新的感悟。那些看似简单的文字，却蕴含着生命最真挚的道理...</p>
+                            <div class="article-footer">
+                                <div class="article-tags">
+                                    <span class="article-tag">读书</span>
+                                    <span class="article-tag">推荐</span>
+                                </div>
+                                <div class="article-stats">
+                                    <span class="stat-item">♡ 412</span>
+                                    <span class="stat-item">💬 58</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="">
+                            <span class="article-category">人物访谈</span>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span class="meta-date">2026年2月22日</span>
+                                <span class="meta-separator">•</span>
+                                <span class="meta-author">林清雪</span>
+                            </div>
+                            <h3 class="article-title">
+                                <a href="#">对话：一位用画笔记录生活的插画师</a>
+                            </h3>
+                            <p class="article-excerpt">她说，每一幅画都是一段故事。我有幸采访到了这位用色彩编织梦想的年轻艺术家...</p>
+                            <div class="article-footer">
+                                <div class="article-tags">
+                                    <span class="article-tag">访谈</span>
+                                    <span class="article-tag">艺术</span>
+                                </div>
+                                <div class="article-stats">
+                                    <span class="stat-item">♡ 189</span>
+                                    <span class="stat-item">💬 24</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="">
+                            <span class="article-category">生活随笔</span>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span class="meta-date">2026年2月15日</span>
+                                <span class="meta-separator">•</span>
+                                <span class="meta-author">林清雪</span>
+                            </div>
+                            <h3 class="article-title">
+                                <a href="#">一个人的咖啡时光</a>
+                            </h3>
+                            <p class="article-excerpt">在这个周末的午后，我独自走进了一家隐藏在巷子深处的小咖啡馆，点了一杯拿铁...</p>
+                            <div class="article-footer">
+                                <div class="article-tags">
+                                    <span class="article-tag">咖啡</span>
+                                    <span class="article-tag">生活</span>
+                                </div>
+                                <div class="article-stats">
+                                    <span class="stat-item">♡ 298</span>
+                                    <span class="stat-item">💬 37</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" alt="">
+                            <span class="article-category">旅行日志</span>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span class="meta-date">2026年2月8日</span>
+                                <span class="meta-separator">•</span>
+                                <span class="meta-author">林清雪</span>
+                            </div>
+                            <h3 class="article-title">
+                                <a href="#">雪山之巅：一次说走就走的旅行</a>
+                            </h3>
+                            <p class="article-excerpt">站在海拔四千米的观景台上，我看到的不是风景，而是一个全新的自己...</p>
+                            <div class="article-footer">
+                                <div class="article-tags">
+                                    <span class="article-tag">雪山</span>
+                                    <span class="article-tag">冒险</span>
+                                </div>
+                                <div class="article-stats">
+                                    <span class="stat-item">♡ 445</span>
+                                    <span class="stat-item">💬 63</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="pagination">
+                    <a href="#" class="page-link disabled">上一页</a>
+                    <a href="#" class="page-link active">1</a>
+                    <a href="#" class="page-link">2</a>
+                    <a href="#" class="page-link">3</a>
+                    <span class="page-ellipsis">...</span>
+                    <a href="#" class="page-link">8</a>
+                    <a href="#" class="page-link">下一页</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">❄ 霜羽集</span>
+                    <p class="footer-desc">记录生活的温度，书写文字的力量</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>导航</h4>
+                        <a href="index.html">首页</a>
+                        <a href="articles.html">文章</a>
+                        <a href="#">关于</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>社交</h4>
+                        <a href="#">微博</a>
+                        <a href="#">知乎</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 霜羽集. Made with ❄ and love</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/snow.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
